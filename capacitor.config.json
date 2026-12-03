@@ -1,0 +1,6 @@
+{
+  "appId": "com.sunnight.pintusadventure",
+  "appName": "Pintus's Adventure",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
